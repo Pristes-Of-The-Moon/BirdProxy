@@ -1,0 +1,39 @@
+---
+description: BirdProxy core engineering rules
+alwaysApply: true
+---
+
+# BirdProxy Engineering Rules
+
+BirdProxy is a high-performance forward proxy and network observability
+platform primarily implemented in Go.
+
+## Rules
+
+- Prefer the Go standard library for networking.
+- Do not hide socket lifecycle behind a large proxy framework.
+- Explicitly define connection ownership.
+- Explicitly define goroutine ownership.
+- All network operations require timeout/cancellation consideration.
+- Avoid goroutine leaks.
+- Avoid unbounded queues.
+- Avoid unbounded resource growth.
+- Concurrent state requires an explicit synchronization strategy.
+- IPv4 and IPv6 must remain architectural considerations.
+- Security-sensitive functionality must be opt-in.
+- Never log secrets or credentials.
+- New networking behavior must include failure-path tests.
+- Performance claims require benchmarks.
+
+## Before generating networking code
+
+Explain:
+
+1. Data flow.
+2. Resource ownership.
+3. Concurrency model.
+4. Failure modes.
+5. Timeout behavior.
+6. Tests.
+
+Then implement.

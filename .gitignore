@@ -1,0 +1,54 @@
+# Build output
+bin/
+dist/
+build/
+*.exe
+
+# Go
+*.test
+*.out
+coverage.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+
+# Cursor local state
+.cursor/*
+!.cursor/rules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.pkcs12
+
+# Runtime
+*.log
+*.pid
+
+# Packet captures / TLS secrets
+*.pcap
+*.pcapng
+*.keys
+sslkeylog.log
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Temporary
+tmp/
+temp/
